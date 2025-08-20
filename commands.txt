@@ -1,0 +1,5 @@
+twilio flex:plugins:start
+twilio flex:plugins:build
+twilio flex:plugins:deploy --changelog "Adds iframe view"
+twilio flex:plugins:release --plugin plugin-iframe-app@0.0.2 --name "Iframe View"
+twilio flex:plugins:release --plugin plugin-iframe-app@0.0.1 --name "Iframe View"
